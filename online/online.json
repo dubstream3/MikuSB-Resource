@@ -7503,9 +7503,9 @@
         "GroupName": "ui.TxtOnlineSeaName",
         "Diff": 1,
         "Date": "",
-        "StartTime": "[202604070400]",
-        "EndTime": "[202604270400]",
-        "AwardTime": "[202604270400]",
+        "StartTime": "[202605110400]",
+        "EndTime": "[202606010400]",
+        "AwardTime": "[202606010400]",
         "OpenHour": "",
         "Condition": {
             "1": 30
@@ -7600,9 +7600,9 @@
         "GroupName": "ui.TxtOnlineSeaName",
         "Diff": 2,
         "Date": "",
-        "StartTime": "[202604110400]",
-        "EndTime": "[202604270400]",
-        "AwardTime": "[202604270400]",
+        "StartTime": "[202605150400]",
+        "EndTime": "[202606010400]",
+        "AwardTime": "[202606010400]",
         "OpenHour": "",
         "Condition": {
             "1": 30
@@ -7697,9 +7697,9 @@
         "GroupName": "ui.TxtOnlineSeaName",
         "Diff": 3,
         "Date": "",
-        "StartTime": "[202604140400]",
-        "EndTime": "[202604270400]",
-        "AwardTime": "[202604270400]",
+        "StartTime": "[202605180400]",
+        "EndTime": "[202606010400]",
+        "AwardTime": "[202606010400]",
         "OpenHour": "",
         "Condition": [
             [
@@ -7800,9 +7800,9 @@
         "GroupName": "",
         "Diff": "",
         "Date": "",
-        "StartTime": "[202602260400]",
-        "EndTime": "[202604090400]",
-        "AwardTime": "[202604090400]",
+        "StartTime": "[202605080400]",
+        "EndTime": "[202605150400]",
+        "AwardTime": "[202605150400]",
         "OpenHour": "",
         "Condition": {
             "1": 20
@@ -7921,9 +7921,9 @@
         "GroupName": "ui.TxtOnlinePurge",
         "Diff": 1,
         "Date": "",
-        "StartTime": "[202604240400]",
-        "EndTime": "[202605140400]",
-        "AwardTime": "[202605140400]",
+        "StartTime": "[202605250400]",
+        "EndTime": "[202606190400]",
+        "AwardTime": "[202606190400]",
         "OpenHour": "",
         "Condition": {
             "1": 30
@@ -8010,9 +8010,9 @@
         "GroupName": "ui.TxtOnlinePurge",
         "Diff": 2,
         "Date": "",
-        "StartTime": "[202604280400]",
-        "EndTime": "[202605140400]",
-        "AwardTime": "[202605140400]",
+        "StartTime": "[202605290400]",
+        "EndTime": "[202606190400]",
+        "AwardTime": "[202606190400]",
         "OpenHour": "",
         "Condition": {
             "1": 30
@@ -8154,9 +8154,9 @@
         "GroupName": "ui.TxtOnlineSeaName",
         "Diff": 0,
         "Date": "",
-        "StartTime": "[202603120400]",
-        "EndTime": "[202604230400]",
-        "AwardTime": "[202604230400]",
+        "StartTime": "[202605110400]",
+        "EndTime": "[202606010400]",
+        "AwardTime": "[202606010400]",
         "OpenHour": "",
         "Condition": {
             "1": 30
@@ -8245,9 +8245,9 @@
         "GroupName": "ui.TxtDLC36.BtnRush",
         "Diff": "",
         "Date": "",
-        "StartTime": "[202603120400]",
-        "EndTime": "[202604230400]",
-        "AwardTime": "[202604230400]",
+        "StartTime": "[202605080400]",
+        "EndTime": "[202606190400]",
+        "AwardTime": "[202606190400]",
         "OpenHour": "",
         "Condition": {
             "1": 20
@@ -8288,9 +8288,9 @@
         "GroupName": "",
         "Diff": "",
         "Date": "",
-        "StartTime": "[202604300400]",
-        "EndTime": "[202605140400]",
-        "AwardTime": "[202605140400]",
+        "StartTime": "[202606050400]",
+        "EndTime": "[202606190400]",
+        "AwardTime": "[202606190400]",
         "OpenHour": "",
         "Condition": {
             "1": 20
@@ -8369,9 +8369,9 @@
         "GroupName": "ui.TxtDLC32.BtnRush",
         "Diff": "",
         "Date": "",
-        "StartTime": "[202603120400]",
-        "EndTime": "[202604230400]",
-        "AwardTime": "[202604230400]",
+        "StartTime": "[202605080400]",
+        "EndTime": "[202606190400]",
+        "AwardTime": "[202606190400]",
         "OpenHour": "",
         "Condition": {
             "1": 20

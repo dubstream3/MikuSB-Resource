@@ -794,8 +794,8 @@
         "GroupIcon": "",
         "GroupName": "",
         "Class": "",
-        "StartTime": "[202604300400]",
-        "EndTime": "[202605140400]",
+        "StartTime": "[202606050400]",
+        "EndTime": "[202606190400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -4410,8 +4410,8 @@
         "GroupIcon": "",
         "GroupName": "",
         "Class": "",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202605080400]",
+        "EndTime": "[202605150400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -14992,8 +14992,8 @@
         "GroupIcon": 1701104,
         "GroupName": "jigsawpuzzle.jigsawpuzzle_ui11",
         "Class": "jigsaw_puzzle",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202605140400]",
+        "StartTime": "[202605080400]",
+        "EndTime": "[202606190400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -16631,7 +16631,7 @@
         "GroupName": "",
         "Class": "free_items",
         "StartTime": "[202602110400]",
-        "EndTime": "[202604090400]",
+        "EndTime": "[202605150400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -16833,8 +16833,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -16871,8 +16871,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202602121000]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -16909,8 +16909,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202602190400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -16947,8 +16947,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202602190400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -16985,8 +16985,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17023,8 +17023,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17061,8 +17061,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17099,8 +17099,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17137,8 +17137,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17175,8 +17175,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17213,8 +17213,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17251,8 +17251,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17289,8 +17289,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17327,8 +17327,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17365,8 +17365,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17403,8 +17403,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17441,8 +17441,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202602121000]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17479,8 +17479,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17517,8 +17517,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17593,8 +17593,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17631,8 +17631,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17669,8 +17669,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17707,8 +17707,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17745,8 +17745,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17783,8 +17783,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17821,8 +17821,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17859,8 +17859,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17897,8 +17897,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17935,8 +17935,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -17973,8 +17973,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18011,8 +18011,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18049,8 +18049,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18087,8 +18087,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18125,8 +18125,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18163,8 +18163,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18201,8 +18201,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18239,8 +18239,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604090400]",
+        "StartTime": "[202601290400]",
+        "EndTime": "[202603120400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18321,8 +18321,8 @@
         "GroupIcon": "",
         "GroupName": "activity.FormerDlc26_title",
         "Class": "former_dlc",
-        "StartTime": "[202604160400]",
-        "EndTime": "[202605140400]",
+        "StartTime": "[202605220400]",
+        "EndTime": "[202606190400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18363,7 +18363,7 @@
         "GroupName": "dreamcard.txtactivity1",
         "Class": "",
         "StartTime": "[202601290400]",
-        "EndTime": "[202604020400]",
+        "EndTime": "[202605080400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18430,8 +18430,8 @@
         "GroupIcon": 1701104,
         "GroupName": "jigsawpuzzle.jigsawpuzzle_ui11",
         "Class": "jigsaw_puzzle",
-        "StartTime": "[202604161000]",
-        "EndTime": "[202605140400]",
+        "StartTime": "[202605221000]",
+        "EndTime": "[202606190400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18517,8 +18517,8 @@
         "GroupIcon": "",
         "GroupName": "",
         "Class": "signin_monthly",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202604230400]",
+        "StartTime": "[202605080400]",
+        "EndTime": "[202605290400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18565,8 +18565,8 @@
         "GroupIcon": "",
         "GroupName": "",
         "Class": "player_return",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202605140400]",
+        "StartTime": "[202605080400]",
+        "EndTime": "[202606190400]",
         "CloseFlag": "",
         "Hide": 1,
         "Condition": [
@@ -18595,8 +18595,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202605140400]",
+        "StartTime": "[202605080400]",
+        "EndTime": "[202607160400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18633,8 +18633,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202605140400]",
+        "StartTime": "[202605080400]",
+        "EndTime": "[202607160400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18671,8 +18671,8 @@
         "GroupIcon": 1701195,
         "GroupName": "activity.TxtActivityTry1",
         "Class": "gacha_try",
-        "StartTime": "[202604230400]",
-        "EndTime": "[202605140400]",
+        "StartTime": "[202605290400]",
+        "EndTime": "[202607160400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18709,8 +18709,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202605140400]",
+        "StartTime": "[202605080400]",
+        "EndTime": "[202606190400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18747,8 +18747,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604161000]",
-        "EndTime": "[202605140400]",
+        "StartTime": "[202605221000]",
+        "EndTime": "[202606190400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18785,8 +18785,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202605140400]",
+        "StartTime": "[202605080400]",
+        "EndTime": "[202606190400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18823,8 +18823,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202605130400]",
+        "StartTime": "[202605080400]",
+        "EndTime": "[202606180400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18861,8 +18861,8 @@
         "GroupIcon": 1701196,
         "GroupName": "activity.TxtActivityTry3",
         "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202605140400]",
+        "StartTime": "[202605080400]",
+        "EndTime": "[202606190400]",
         "CloseFlag": "",
         "Hide": "",
         "Condition": [
@@ -18890,119 +18890,5 @@
         ],
         "ContentDes": "",
         "TitleDes": "activity.TxtActivityTry2_102"
-    },
-    {
-        "Id": 614,
-        "Index": 9,
-        "Tab": 1,
-        "GroupId": 576,
-        "GroupIcon": 1701196,
-        "GroupName": "activity.TxtActivityTry3",
-        "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202605140400]",
-        "CloseFlag": "",
-        "Hide": "",
-        "Condition": [
-            [
-                [
-                    2,
-                    11429
-                ]
-            ],
-            [
-                [
-                    2,
-                    10104
-                ]
-            ]
-        ],
-        "ModeId": 1011,
-        "BG": 1602167,
-        "TitleIcon": 1701196,
-        "TitleImg": "",
-        "ImgPic": "",
-        "HelpDes": [
-            "activity.try_girl_test1",
-            1
-        ],
-        "ContentDes": "",
-        "TitleDes": "activity.TxtActivityTry2_84"
-    },
-    {
-        "Id": 615,
-        "Index": 9,
-        "Tab": 1,
-        "GroupId": 576,
-        "GroupIcon": 1701196,
-        "GroupName": "activity.TxtActivityTry3",
-        "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202605140400]",
-        "CloseFlag": "",
-        "Hide": "",
-        "Condition": [
-            [
-                [
-                    2,
-                    11429
-                ]
-            ],
-            [
-                [
-                    2,
-                    10104
-                ]
-            ]
-        ],
-        "ModeId": 1011,
-        "BG": 1602167,
-        "TitleIcon": 1701196,
-        "TitleImg": "",
-        "ImgPic": "",
-        "HelpDes": [
-            "activity.try_girl_test1",
-            1
-        ],
-        "ContentDes": "",
-        "TitleDes": "activity.TxtActivityTry2_74"
-    },
-    {
-        "Id": 617,
-        "Index": 9,
-        "Tab": 1,
-        "GroupId": 576,
-        "GroupIcon": 1701196,
-        "GroupName": "activity.TxtActivityTry3",
-        "Class": "gacha_try",
-        "StartTime": "[202604020400]",
-        "EndTime": "[202605140400]",
-        "CloseFlag": "",
-        "Hide": "",
-        "Condition": [
-            [
-                [
-                    2,
-                    11429
-                ]
-            ],
-            [
-                [
-                    2,
-                    10104
-                ]
-            ]
-        ],
-        "ModeId": 1011,
-        "BG": 1602167,
-        "TitleIcon": 1701196,
-        "TitleImg": "",
-        "ImgPic": "",
-        "HelpDes": [
-            "activity.try_girl_test1",
-            1
-        ],
-        "ContentDes": "",
-        "TitleDes": "activity.TxtActivityTry2_85"
     }
 ]
