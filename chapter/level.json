@@ -43135,7 +43135,7 @@
         "RecommendLevelOffset": "",
         "MultipleFight": 0,
         "AgainFight": 0,
-        "NextID": 0,
+        "NextID": 51712,
         "PlayerExp": 0,
         "RoleExp": 0,
         "TeamRuleID": "",
@@ -43160,6 +43160,104 @@
         "PictureBoss": "",
         "PictureLevel": "",
         "TaskPath": "Task16/Task16_st11.Task16_st11",
+        "Buff": "",
+        "LevelTime": "",
+        "NoSlotStory": 1
+    },
+    {
+        "ID": 51712,
+        "Type": 2,
+        "MapID": 50000,
+        "FightID": 1,
+        "Condition": {
+            "2": 51711
+        },
+        "ConsumeVigor": [
+            0,
+            0
+        ],
+        "StarCondition": "",
+        "Monster": "",
+        "LevelStrength": "",
+        "ShowListType": "",
+        "RecommendPower": "",
+        "RecommendLevelOffset": "",
+        "MultipleFight": 0,
+        "AgainFight": 0,
+        "NextID": 51713,
+        "PlayerExp": 0,
+        "RoleExp": 0,
+        "TeamRuleID": "",
+        "TimlyTeamRule": "",
+        "StarAward": "",
+        "FirstDropID": [
+            1000
+        ],
+        "BaseDropID": "",
+        "RandomDropID": "",
+        "ShowAward": [
+            [
+                4,
+                3,
+                2,
+                1,
+                20
+            ]
+        ],
+        "ShowRandomAward": "",
+        "ShowFirstAward": "",
+        "PictureBoss": "",
+        "PictureLevel": "",
+        "TaskPath": "Task16/Task16_st12.Task16_st12",
+        "Buff": "",
+        "LevelTime": "",
+        "NoSlotStory": 1
+    },
+    {
+        "ID": 51713,
+        "Type": 2,
+        "MapID": 50000,
+        "FightID": 1,
+        "Condition": {
+            "2": 51712
+        },
+        "ConsumeVigor": [
+            0,
+            0
+        ],
+        "StarCondition": "",
+        "Monster": "",
+        "LevelStrength": "",
+        "ShowListType": "",
+        "RecommendPower": "",
+        "RecommendLevelOffset": "",
+        "MultipleFight": 0,
+        "AgainFight": 0,
+        "NextID": 0,
+        "PlayerExp": 0,
+        "RoleExp": 0,
+        "TeamRuleID": "",
+        "TimlyTeamRule": "",
+        "StarAward": "",
+        "FirstDropID": [
+            1000
+        ],
+        "BaseDropID": "",
+        "RandomDropID": "",
+        "ShowAward": [
+            [
+                4,
+                3,
+                2,
+                1,
+                20
+            ]
+        ],
+        "ShowRandomAward": "",
+        "ShowFirstAward": "",
+        "PictureBoss": "",
+        "PictureLevel": "",
+        "TaskPath": "Task16/Task16_st13.Task16_st13",
         "Buff": "",
         "LevelTime": "",
         "NoSlotStory": 1
