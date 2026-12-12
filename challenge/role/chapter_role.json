@@ -1614,8 +1614,40 @@
             41787
         ],
         "StarAward": "",
-        "Begin": "[202603120400]",
+        "Begin": "[202605080400]",
         "End": "[209909191400]",
         "Type": 2
+    },
+    {
+        "ID": 1441,
+        "Difficult": 1,
+        "Character": [
+            1,
+            4,
+            4,
+            1
+        ],
+        "Condition": [
+            [
+                3,
+                1,
+                4,
+                4,
+                1
+            ]
+        ],
+        "Level": [
+            41788,
+            41789,
+            41790
+        ],
+        "StarAward": "",
+        "Begin": "[202605221000]",
+        "End": "[209909191400]",
+        "Type": 2,
+        "Num": "",
+        "Activity": "",
+        "FragmentActivity": "",
+        "JigsawPuzzleID": 3
     }
 ]
